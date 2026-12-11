@@ -333,3 +333,35 @@ h2 { font-size: clamp(32px, 4.6vw, 54px); line-height: 1.08; letter-spacing: -.0
   .hero .status { border-radius: 14px; align-items: flex-start; }
   .hero .status .dot { margin-top: 5px; }
 }
+
+/* ---------- Small phones: keep every mock-up inside its card ---------- */
+.project, .project-copy, .project-visual, .store, .flow, .metrics, .publish { min-width: 0; }
+.store-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.app b, .app small { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .hero { padding-bottom: 8px; }
+  #work { padding-top: 64px; }
+  .tags li { font-size: 12px; }
+}
+@media (max-width: 520px) {
+  .wrap { padding: 0 18px; }
+  .project { padding: 20px 16px; gap: 24px; }
+  .project-visual { padding: 14px; border-radius: 16px; }
+  .phone { width: min(232px, 100%); transform: none; }
+  .store-body { padding: 12px; }
+  .store-grid { gap: 6px; }
+  .app { padding: 8px; }
+  .app span { width: 22px; height: 22px; }
+  .credits { font-size: 10.5px; padding: 2px 7px; }
+  .flow li { grid-template-columns: 30px minmax(0, 1fr); gap: 10px; padding: 9px 10px; }
+  .flow li small { display: none; }
+  .fi { width: 30px; height: 30px; font-size: 14px; }
+  .flow li:not(:last-child)::after { left: 25px; }
+  .stats > div, .metric { min-width: 0; }
+  .contact-card h2 { font-size: 30px; }
+  .email { font-size: 24px; }
+}
+@media (max-width: 360px) {
+  .store-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .btn { padding: 0 16px; font-size: 14px; }
+}
