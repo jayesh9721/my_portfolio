@@ -1,14 +1,328 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Automation Engineer & AI Workflow Architect — Building intelligent automation systems using AI, APIs, and workflow platforms." />
-    <title>AutoFlow — Automation Engineer & AI Workflow Architect</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jayesh Makhar · AI Automation Engineer</title>
+  <meta name="description" content="Jayesh Makhar, AI Automation Engineer. I build AI agents, n8n automations and full-stack products on Claude and OpenAI. Remote, available to join immediately." />
+  <meta name="theme-color" content="#0b0d12" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jayesh Makhar · AI Automation Engineer" />
+  <meta property="og:description" content="AI agents, n8n automations and full-stack products. Remote, available to join immediately." />
+  <meta property="og:image" content="https://my-portfolio-brown-ten-47.vercel.app/og.png" />
+  <meta property="og:url" content="https://my-portfolio-brown-ten-47.vercel.app/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Jayesh Makhar, home">
+        <span class="brand-mark">JM</span>
+        <span class="brand-name">Jayesh Makhar</span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#demos">Demos</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-sm btn-light nav-cta" href="/Jayesh_Makhar_Resume_AI_Automation.pdf" download>Resume</a>
+      <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <p class="status reveal"><span class="dot"></span>Available to join immediately · Remote · Full-time or contract</p>
+        <h1 class="reveal">I build AI automations<br /><em>that run real businesses.</em></h1>
+        <p class="lede reveal">
+          I'm Jayesh, an AI Automation Engineer with 3 years of hands-on work. I design AI agents,
+          n8n workflows and full-stack products on the Claude and OpenAI APIs, and I ship them to production.
+        </p>
+        <div class="cta reveal">
+          <a class="btn btn-light" href="#work">See my work <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="/Jayesh_Makhar_Resume_AI_Automation.pdf" download>Download resume</a>
+          <a class="btn btn-ghost" href="mailto:jayeshmakhar@gmail.com">Email me</a>
+        </div>
+
+        <dl class="stats reveal">
+          <div><dt>40+</dt><dd>internal apps on a platform I built solo</dd></div>
+          <div><dt>16,000+</dt><dd>businesses processed in 72 hours</dd></div>
+          <div><dt>4</dt><dd>platforms auto-published from one idea</dd></div>
+          <div><dt>Live</dt><dd>Axoride, my shared-taxi product</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2>Four systems I designed, built and shipped.</h2>
+        </div>
+
+        <!-- Project 1: Axoride -->
+        <article class="project reveal">
+          <div class="project-copy">
+            <div class="project-meta"><span class="num">01</span><span class="pill pill-live"><span class="dot"></span>Live product</span></div>
+            <h3>Axoride</h3>
+            <p class="project-sub">Shared-taxi platform for South India</p>
+            <p>
+              A mobile-first cab-sharing app that lets riders going the same way share one taxi and split the fare.
+              I built and run it end to end: booking and rider matching, OTP login, online payments and production deployment.
+            </p>
+            <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>AWS Amplify</li><li>OTP auth</li><li>Payments</li></ul>
+            <a class="link" href="https://www.axoride.in/" target="_blank" rel="noopener">Visit axoride.in <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="project-visual visual-axo" aria-hidden="true">
+            <div class="phone">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div class="ph-top"><span class="ph-logo">axoride</span><span class="ph-chip">Shared</span></div>
+                <div class="ph-route">
+                  <div class="ph-stop"><span class="ph-pin a"></span><div><small>From</small><b>Bengaluru</b></div></div>
+                  <div class="ph-line"></div>
+                  <div class="ph-stop"><span class="ph-pin b"></span><div><small>To</small><b>Mysuru</b></div></div>
+                </div>
+                <div class="ph-card">
+                  <div class="ph-row"><span>Seats left</span><b>2 of 4</b></div>
+                  <div class="ph-seats"><i class="on"></i><i class="on"></i><i></i><i></i></div>
+                  <div class="ph-row"><span>Your share</span><b>₹ split fare</b></div>
+                </div>
+                <div class="ph-btn">Book shared seat</div>
+                <div class="ph-otp"><span>OTP</span><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Internal app store -->
+        <article class="project project-flip reveal">
+          <div class="project-copy">
+            <div class="project-meta"><span class="num">02</span><span class="pill">Enterprise client</span></div>
+            <h3>Internal App Store Platform</h3>
+            <p class="project-sub">For an enterprise digital agency</p>
+            <p>
+              I single-handedly built an internal "app store" that hosts 40+ in-house tools for the whole company.
+              Teams discover and launch apps in one place, usage runs on a credits system, and built-in observability
+              tracks app usage and health.
+            </p>
+            <ul class="tags"><li>React</li><li>Full stack</li><li>GCP</li><li>Cloud SQL</li><li>Observability</li></ul>
+          </div>
+          <div class="project-visual visual-store" aria-hidden="true">
+            <div class="store">
+              <div class="store-bar"><i></i><i></i><i></i><span>apps.internal</span></div>
+              <div class="store-body">
+                <div class="store-head"><b>App Store</b><span class="credits">◎ 1,240 credits</span></div>
+                <div class="store-grid">
+                  <div class="app"><span style="--h:217"></span><b>Report Gen</b><small>Analytics</small></div>
+                  <div class="app"><span style="--h:262"></span><b>Copy AI</b><small>Content</small></div>
+                  <div class="app"><span style="--h:160"></span><b>Lead Finder</b><small>Sales</small></div>
+                  <div class="app"><span style="--h:28"></span><b>Brief Bot</b><small>Strategy</small></div>
+                  <div class="app"><span style="--h:340"></span><b>Ad Audit</b><small>Media</small></div>
+                  <div class="app more"><b>+35</b><small>more apps</small></div>
+                </div>
+                <div class="store-health">
+                  <span>Health</span>
+                  <div class="bars"><i style="--v:.6"></i><i style="--v:.8"></i><i style="--v:.5"></i><i style="--v:.9"></i><i style="--v:.7"></i><i style="--v:.95"></i><i style="--v:.75"></i><i style="--v:.85"></i></div>
+                  <b class="ok">● Healthy</b>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: AI content automation -->
+        <article class="project reveal">
+          <div class="project-copy">
+            <div class="project-meta"><span class="num">03</span><span class="pill">n8n · AI agents</span></div>
+            <h3>AI Content Automation System</h3>
+            <p class="project-sub">One idea in, finished content on four platforms out</p>
+            <p>
+              Production n8n workflows behind a simple web UI. An idea becomes an AI-written script, a voiceover,
+              images and a video, and after a human approval step it is published to YouTube, TikTok, LinkedIn and Facebook.
+              A second pipeline researches, writes and publishes blog posts to WordPress.
+            </p>
+            <ul class="tags"><li>n8n</li><li>LLM agents</li><li>Pinecone</li><li>ElevenLabs</li><li>AI image &amp; video</li><li>WordPress</li></ul>
+            <a class="link" href="#demos">Watch the n8n demo <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="project-visual visual-flow" aria-hidden="true">
+            <ol class="flow">
+              <li><span class="fi">💡</span><b>Idea</b><small>from web UI</small></li>
+              <li><span class="fi">✍️</span><b>Script</b><small>LLM agent + RAG</small></li>
+              <li><span class="fi">🎙️</span><b>Voiceover</b><small>ElevenLabs</small></li>
+              <li><span class="fi">🖼️</span><b>Images &amp; video</b><small>AI models</small></li>
+              <li class="approve"><span class="fi">✅</span><b>Human approval</b><small>one click</small></li>
+            </ol>
+            <div class="publish">
+              <span>YouTube</span><span>TikTok</span><span>LinkedIn</span><span>Facebook</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: Lead gen -->
+        <article class="project project-flip reveal">
+          <div class="project-copy">
+            <div class="project-meta"><span class="num">04</span><span class="pill">Data at scale</span></div>
+            <h3>AI Lead Generation Platform</h3>
+            <p class="project-sub">An entire city's businesses, in 72 hours</p>
+            <p>
+              Scrapes every zip code of a city in parallel browsers, then enriches, verifies and de-duplicates the results,
+              with a live dashboard to monitor each job. One run turned 16,000+ businesses into 20,000+ leads
+              and 10,000+ verified emails.
+            </p>
+            <ul class="tags"><li>Next.js</li><li>Supabase</li><li>GCP</li><li>Apify</li><li>Selenium</li><li>n8n</li><li>MillionVerifier</li></ul>
+          </div>
+          <div class="project-visual visual-leads" aria-hidden="true">
+            <div class="metrics">
+              <div class="metric"><b>16,000+</b><span>businesses processed</span></div>
+              <div class="metric"><b>20,000+</b><span>leads generated</span></div>
+              <div class="metric"><b>10,000+</b><span>verified emails</span></div>
+              <div class="metric accent"><b>72 hrs</b><span>start to finish</span></div>
+            </div>
+            <div class="pipeline">
+              <span>Scrape</span><i></i><span>Enrich</span><i></i><span>Verify</span><i></i><span>Dedupe</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- DEMOS -->
+    <section class="section section-alt" id="demos">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Video walkthroughs</p>
+          <h2>See the systems running.</h2>
+          <p class="section-lede">Short Loom recordings where I walk through real builds.</p>
+        </div>
+        <div class="demos">
+          <figure class="demo reveal">
+            <button class="video" data-loom="bf241cb21a0741ef990746aa3da1bf13" aria-label="Play the n8n automation projects video">
+              <span class="play" aria-hidden="true"></span>
+              <span class="video-label">n8n automation projects</span>
+            </button>
+            <figcaption><b>n8n automation projects</b><a href="https://www.loom.com/share/bf241cb21a0741ef990746aa3da1bf13" target="_blank" rel="noopener">Open in Loom ↗</a></figcaption>
+          </figure>
+          <figure class="demo reveal">
+            <button class="video video-b" data-loom="cd62de40d8df496a9c56457a3d245fc1" aria-label="Play the AI, Claude and full-stack projects video">
+              <span class="play" aria-hidden="true"></span>
+              <span class="video-label">AI, Claude &amp; full-stack projects</span>
+            </button>
+            <figcaption><b>AI, Claude &amp; full-stack projects</b><a href="https://www.loom.com/share/cd62de40d8df496a9c56457a3d245fc1" target="_blank" rel="noopener">Open in Loom ↗</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="wrap two-col">
+        <div class="section-head reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>Freelance &amp; contract AI Automation Engineer.</h2>
+          <p class="section-lede">Remote · Jan 2024 to present</p>
+        </div>
+        <ol class="timeline">
+          <li class="reveal">
+            <div class="tl-head"><b>Optiserv Consultancy</b><span>Jan – May 2026</span></div>
+            <p class="tl-role">Automation Executive</p>
+            <p>Built AI-powered n8n workflows and API integrations that cut campaign management effort by about 60% across 5+ client campaigns.</p>
+          </li>
+          <li class="reveal">
+            <div class="tl-head"><b>LowCodo</b><span>Nov 2025 – Jan 2026</span></div>
+            <p class="tl-role">AI Automation Developer</p>
+            <p>Built Make.com and PracticePanther workflows for law firms, cutting admin work by about 70%, and automated the sales pipeline in Monday.com.</p>
+          </li>
+          <li class="reveal">
+            <div class="tl-head"><b>Independent clients</b><span>2024 – Present</span></div>
+            <p class="tl-role">Freelance engineer</p>
+            <p>WhatsApp lead capture and CRM follow-ups for 5+ clients (about 80% faster response), plus order and notification flows for 3+ online stores (about 50% less handling time).</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Toolkit</p>
+          <h2>What I work with.</h2>
+        </div>
+        <div class="skills">
+          <div class="skill reveal">
+            <h4>AI &amp; LLMs</h4>
+            <ul class="tags"><li>Claude API</li><li>OpenAI API</li><li>OpenRouter</li><li>AI agents</li><li>Agentic workflows</li><li>RAG · Pinecone</li><li>Prompt engineering</li><li>Hugging Face</li><li>ElevenLabs</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h4>Automation</h4>
+            <ul class="tags"><li>n8n</li><li>Make (Certified Partner)</li><li>Zapier</li><li>Apify</li><li>Selenium</li><li>REST APIs &amp; webhooks</li><li>Google Apps Script</li><li>Slack &amp; Telegram bots</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h4>Development</h4>
+            <ul class="tags"><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>Node.js</li><li>FastAPI</li><li>Express</li><li>Tailwind CSS</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h4>Data, cloud &amp; CRM</h4>
+            <ul class="tags"><li>PostgreSQL</li><li>Supabase</li><li>MongoDB</li><li>Prisma</li><li>GCP</li><li>AWS</li><li>Vercel</li><li>Docker</li><li>HubSpot</li><li>Airtable</li><li>Monday.com</li></ul>
+          </div>
+        </div>
+        <div class="certs reveal">
+          <p class="eyebrow">Certifications</p>
+          <ul>
+            <li>Claude AI Certification · Anthropic</li>
+            <li>Make Partner Certification</li>
+            <li>GitHub CI/CD Certification</li>
+            <li>Monday.com Workflow Specialist</li>
+            <li>Postman API Fundamentals Student Expert</li>
+          </ul>
+          <p class="edu">B.Tech, Computer Science Engineering · SAGE University, Indore · CGPA 8.56</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <div class="contact-card reveal">
+          <p class="status"><span class="dot"></span>Available to join immediately</p>
+          <h2>Let's build your next automation.</h2>
+          <p class="section-lede">Open to remote full-time roles and contract work across India, US and EU time zones. Based in Indore, India (IST).</p>
+          <a class="email" href="mailto:jayeshmakhar@gmail.com">jayeshmakhar@gmail.com</a>
+          <div class="cta">
+            <a class="btn btn-light" href="/Jayesh_Makhar_Resume_AI_Automation.pdf" download>Resume · AI Automation</a>
+            <a class="btn btn-ghost" href="/Jayesh_Makhar_Resume_Full_Stack.pdf" download>Resume · Full Stack</a>
+          </div>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/jayeshmakhar" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://github.com/jayesh9721" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.axoride.in/" target="_blank" rel="noopener">Axoride ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Jayesh Makhar</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
 </html>
