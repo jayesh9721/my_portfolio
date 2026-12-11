@@ -1,7 +1,7 @@
 # Jayesh Makhar · Portfolio
 
 Personal portfolio of Jayesh Makhar, AI Automation Engineer.
-Live: https://my-portfolio-brown-ten-47.vercel.app
+Live: https://my-portfolio-lemon-eight-l312reqw66.vercel.app
 
 Plain HTML, CSS and JavaScript, built with Vite. No framework, so it loads fast on any device.
 
